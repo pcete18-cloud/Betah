@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ZAPPWEAR – Streetwear Global</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+    <img src="assets/logo.png" alt="Zappwear Logo">
+  </div>
+
+  <nav class="nav">
+    <a href="#">Home</a>
+    <a href="#">Calças</a>
+    <a href="#">T-Shirt</a>
+    <a href="#">Acessórios</a>
+    <a href="#">Carrinho</a>
+  </nav>
+
+  <div class="selectors">
+    <select id="language">
+      <option>🇵🇹 PT</option>
+      <option>🇧🇷 BR</option>
+      <option>🇫🇷 FR</option>
+      <option>🇬🇧 EN</option>
+      <option>🇳🇱 NL</option>
+    </select>
+
+    <select id="currency">
+      <option>€ EUR</option>
+      <option>$ USD</option>
+      <option>R$ BRL</option>
+      <option>£ GBP</option>
+    </select>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>STREETWEAR GLOBAL</h1>
+  <p>ZAPPWEAR — estilo urbano sem fronteiras</p>
+</section>
+
+<section class="products">
+  <div class="product">
+    <h3>T-Shirt Básica</h3>
+    <p class="price">12,99€</p>
+    <button>Comprar</button>
+  </div>
+
+  <div class="product">
+    <h3>T-Shirt Premium</h3>
+    <p class="price">29,90€</p>
+    <button>Comprar</button>
+  </div>
+
+  <div class="product">
+    <h3>Bolsa Street Unissex</h3>
+    <p class="price">24,90€</p>
+    <button>Comprar</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 ZAPPWEAR – All rights reserved</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
